@@ -51,7 +51,7 @@ object frmOTAIntfSearch: TfrmOTAIntfSearch
         Top = 307
         Width = 764
         Height = 193
-        ActivePage = tabCodeView
+        ActivePage = tabCreationPaths
         Align = alBottom
         MultiLine = True
         TabOrder = 1
@@ -715,7 +715,11 @@ object frmOTAIntfSearch: TfrmOTAIntfSearch
     Options.AutoDetectEnabled = True
     Options.AutoDetectLineLimit = 0
     Options.Visible = False
+    CommentAttri.Foreground = clGreen
+    DirectiveAttri.Foreground = clTeal
     DirectiveAttri.Style = [fsBold]
+    NumberAttri.Foreground = clBlue
+    StringAttri.Foreground = clBlue
     Left = 104
     Top = 144
   end

@@ -1443,7 +1443,7 @@ Procedure TfrmOTAIntfSearch.vstInterfacesAfterCellPaint(Sender: TBaseVirtualTree
   Procedure HighlightText(Const MC : TMatchCollection; Const strText : String; Const iColor : TColor);
 
   Const
-    iPadding = 18 + 26 + 2;
+    iPadding = 18 + 26;// + 2;
 
   Var
     iStart: Integer;
@@ -1773,6 +1773,7 @@ Begin
       ltLoop               : TargetCanvas.Font.Color := FOptions.Colour[ocLoop];
     End Else
       TargetCanvas.Font.Color := clHighlightText;
+
   TargetCanvas.Font.Color := StyleServices.GetSystemColor(TargetCanvas.Font.Color);
 End;
 
